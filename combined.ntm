@@ -119,7 +119,7 @@
 2G;234;15;10168;303;0;47;;;-;8
 2G;234;15;10175;null;0;37;;;-;19
 2G;234;15;10188;303;0;62;;;-;5
-2G;234;10;10191;21765;0;26;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];123
+2G;234;10;10191;21765;0;26;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];123
 2G;234;10;10243;null;0;27;51.87071984072185;-2.4322794377803802;Huntley Hill, Chapel Lane, Huntley, Gloucestershire, England, UK [GL17 0PT];114
 2G;234;30;10359;null;0;55;;;-;667
 2G;234;30;10360;2302;0;1;;;-;669
@@ -517,7 +517,7 @@
 2G;234;10;29907;21785;0;52;51.83802404848201;-2.267405390739441;Ashmore House, Corolin Road, Lower Tuffley Lane, Gloucester, Gloucestershire, England, UK;121
 2G;234;10;29959;null;0;54;52.11866649950607;-4.3774184212088585;Pen Garnwen, Ceredigion, Wales, UK;114
 2G;234;10;29977;21785;0;33;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;124
-2G;234;10;30191;null;0;59;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];120
+2G;234;10;30191;null;0;59;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];120
 2G;234;15;30356;null;0;18;;;-;18
 2G;234;15;30357;309;0;6;;;-;11
 2G;234;15;30370;309;0;13;;;-;3
@@ -4008,10 +4008,6 @@
 4G;234;15;10;24606;6411;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;6300
 4G;234;15;14;24606;6411;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;223
 4G;234;15;24;24606;6411;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;223
-4G;234;10;110;16609;6411;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;6400
-4G;234;10;114;16609;6411;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;347
-4G;234;10;120;16609;6411;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;6400
-4G;234;10;124;16609;6411;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;347
 4G;234;15;10;24723;6418;471;51.832943097361046;-2.204064354300499;Upton St Leonards Recreational Ground, Birchall Lane, M5 South, Upton St Leonards, Gloucester, Gloucestershire, England, UK;6300
 4G;234;15;12;24723;6418;206;51.832943097361046;-2.204064354300499;Upton St Leonards Recreational Ground, Birchall Lane, M5 South, Upton St Leonards, Gloucester, Gloucestershire, England, UK;3501
 4G;234;15;14;24723;6418;494;51.832943097361046;-2.204064354300499;Upton St Leonards Recreational Ground, Birchall Lane, M5 South, Upton St Leonards, Gloucester, Gloucestershire, England, UK;223
@@ -4024,12 +4020,14 @@
 4G;234;20;1;1336;6420;469;52.65233741220613;1.3072218373417854;20 Denton Rd, Norwich, Norfolk, England, UK;1363
 4G;234;20;0;3334;6426;117;53.4130783353474;-2.97680240124464;50 St Anne St, Liverpool, Merseyside, England, UK;1363
 4G;234;20;2;3334;6426;230;53.4130783353474;-2.97680240124464;50 St Anne St, Liverpool, Merseyside, England, UK;1363
+4G;234;20;6;7401;6428;442;54.7752692800737;-2.85799328237772;Unnamed Road, Carlisle, Cumbria, England, UK;6175
+4G;234;20;7;7401;6428;242;54.7752692800737;-2.85799328237772;Unnamed Road, Carlisle, Cumbria, England, UK;6175
 4G;234;15;10;24610;6428;20;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;6300
 4G;234;15;20;24610;6428;19;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;6300
-4G;234;10;110;16624;6428;20;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;6400
-4G;234;10;112;16624;6428;20;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;3725
-4G;234;10;120;16624;6428;19;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;6400
-4G;234;10;122;16624;6428;19;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;3725
+4G;234;10;110;17072;6428;20;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;6400
+4G;234;10;112;17072;6428;20;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;3725
+4G;234;10;120;17072;6428;19;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;6400
+4G;234;10;122;17072;6428;19;51.71003378432002;-2.396339848637581;Cross Country Route, Woodend Lane, Tumpy Green, Cam, Gloucestershire, England, UK;3725
 4G;234;20;0;3836;6429;264;53.70544289495225;-0.8734865114092827;Goole Railway Station, 4 St John's Court, Goole, East Riding of Yorkshire, England, UK;1363
 4G;234;20;1;3836;6429;466;53.70544289495225;-0.8734865114092827;Goole Railway Station, 4 St John's Court, Goole, East Riding of Yorkshire, England, UK;1363
 4G;234;15;10;24610;6434;9;51.6407933;-2.6759155;Upper Nelson Street, Chepstow, Monmouthshire, Wales, UK;6300
@@ -9864,18 +9862,18 @@
 4G;234;30;2;25331;16812;427;51.662900872860625;-2.0613758638501167;Cotswold Airport, A429, Rodmarton, Gloucestershire, England, UK;1617
 4G;234;30;0;25331;16813;338;51.72177871029594;-2.1297302842140198;Westley Farm, Stroud, Gloucestershire, England, UK;1617
 4G;234;30;2;25331;16813;337;51.72177871029594;-2.1297302842140198;Westley Farm, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;0;25331;16814;359;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;16814;199;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1617
-4G;234;30;3;25331;16814;359;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1815
-4G;234;30;4;25331;16814;199;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1815
-4G;234;30;12;25330;16814;279;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;6225
-4G;234;30;13;25330;16814;280;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;6225
+4G;234;30;0;26391;16814;359;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1617
+4G;234;30;1;26391;16814;199;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1617
+4G;234;30;3;26391;16814;359;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1815
+4G;234;30;4;26391;16814;199;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1815
+4G;234;30;12;26390;16814;279;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;6225
+4G;234;30;13;26390;16814;280;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;6225
 4G;234;30;0;26621;16815;230;51.968430279127105;-2.108836881816387;Bozard Lane, Stoke Orchard, Gloucestershire, England, UK;1617
 4G;234;30;1;26621;16815;485;51.968430279127105;-2.108836881816387;Bozard Lane, Stoke Orchard, Gloucestershire, England, UK;1617
 4G;234;30;3;26621;16815;230;51.968430279127105;-2.108836881816387;Bozard Lane, Stoke Orchard, Gloucestershire, England, UK;1815
 4G;234;30;4;26621;16815;485;51.968430279127105;-2.108836881816387;Bozard Lane, Stoke Orchard, Gloucestershire, England, UK;1815
-4G;234;30;0;25331;16816;379;51.76307120531017;-2.287595383822918;Off Gloucester Road B4008, Standish, Stonehouse, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;16816;378;51.76307120531017;-2.287595383822918;Off Gloucester Road B4008, Standish, Stonehouse, Gloucestershire, England, UK;1617
+4G;234;30;0;26391;16816;379;51.76307120531017;-2.287595383822918;Off Gloucester Road B4008, Standish, Stonehouse, Gloucestershire, England, UK;1617
+4G;234;30;1;26391;16816;378;51.76307120531017;-2.287595383822918;Off Gloucester Road B4008, Standish, Stonehouse, Gloucestershire, England, UK;1617
 4G;234;30;0;26411;16818;171;51.722961369184986;-1.9722752894918634;Abbey Way A435, Bowling Green, Cirencester, Cotswolds District, Gloucestershire, England, UK [GL7 2DY];1617
 4G;234;30;0;25331;16822;117;51.59216800386457;-2.3993881791830063;Wickwar Telephone Exchange, Wickwar, South Gloucestershire, West of England, England, UK;1617
 4G;234;30;12;25330;16822;107;51.59216800386457;-2.3993881791830063;Wickwar Telephone Exchange, Wickwar, South Gloucestershire, West of England, England, UK;6225
@@ -10537,21 +10535,21 @@
 4G;234;30;3;26411;18381;234;51.74026391702845;-2.2386853024363518;Dudbridge Substation, Dudbridge Hill, Dudbridge, Stroud, Gloucestershire, England, UK;1815
 4G;234;30;4;26411;18381;235;51.74026391702845;-2.2386853024363518;Dudbridge Substation, Dudbridge Hill, Dudbridge, Stroud, Gloucestershire, England, UK;1815
 4G;234;30;5;26411;18381;236;51.74026391702845;-2.2386853024363518;Dudbridge Substation, Dudbridge Hill, Dudbridge, Stroud, Gloucestershire, England, UK;1815
-4G;234;30;0;25331;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;2;25331;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;3;25331;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1815
-4G;234;30;4;25331;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1815
-4G;234;30;5;25331;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1815
-4G;234;30;6;25331;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3350
-4G;234;30;7;25331;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3350
-4G;234;30;8;25331;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3350
-4G;234;30;9;25331;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3179
-4G;234;30;10;25331;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3179
-4G;234;30;11;25331;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3179
-4G;234;30;12;25330;18382;72;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;6225
-4G;234;30;13;25330;18382;73;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;6225
-4G;234;30;14;25330;18382;74;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;6225
+4G;234;30;0;26411;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;3;26411;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1815
+4G;234;30;4;26411;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1815
+4G;234;30;5;26411;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;1815
+4G;234;30;6;26411;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3350
+4G;234;30;7;26411;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3350
+4G;234;30;8;26411;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3350
+4G;234;30;9;26411;18382;66;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3179
+4G;234;30;10;26411;18382;68;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3179
+4G;234;30;11;26411;18382;67;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;3179
+4G;234;30;12;26410;18382;72;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;6225
+4G;234;30;13;26410;18382;73;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;6225
+4G;234;30;14;26410;18382;74;51.74819089190311;-2.2477494925260544;Prince of Wales Inn, Cashes Green Road, Cashes Green, Stroud, Gloucestershire, England, UK;6225
 4G;234;30;0;26411;18383;331;;;-;1617
 4G;234;30;0;26621;18384;339;51.99749983719792;-2.153351493179798;Bartholomew House, Oldbury Rd, Tewkesbury, Gloucestershire, England, UK;1617
 4G;234;30;1;26621;18384;340;51.99749983719792;-2.153351493179798;Bartholomew House, Oldbury Rd, Tewkesbury, Gloucestershire, England, UK;1617
@@ -10580,21 +10578,6 @@
 4G;234;15;32;24610;18441;91;51.73709169948979;-2.5195303559303284;Driffield Farm, Driffield Road, Lydney, Forest of Dean, Gloucestershire, England, UK;3501
 4G;234;15;34;24610;18441;91;51.73709169948979;-2.5195303559303284;Driffield Farm, Driffield Road, Lydney, Forest of Dean, Gloucestershire, England, UK;223
 4G;234;15;38;24610;18441;91;51.73709169948979;-2.5195303559303284;Driffield Farm, Driffield Road, Lydney, Forest of Dean, Gloucestershire, England, UK;2850
-4G;234;15;10;24606;18445;44;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6300
-4G;234;15;12;24606;18445;44;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3501
-4G;234;15;14;24606;18445;44;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;223
-4G;234;15;20;24606;18445;42;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6300
-4G;234;15;22;24606;18445;42;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3501
-4G;234;15;24;24606;18445;42;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;223
-4G;234;15;30;24606;18445;43;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6300
-4G;234;15;32;24606;18445;43;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3501
-4G;234;15;34;24606;18445;43;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;223
-4G;234;10;110;16609;18445;458;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6400
-4G;234;10;112;16609;18445;458;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3725
-4G;234;10;120;16609;18445;456;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6400
-4G;234;10;122;16609;18445;456;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3725
-4G;234;10;130;16609;18445;457;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6400
-4G;234;10;132;16609;18445;457;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3725
 4G;234;15;10;57417;18451;193;52.972335328388695;-2.315409891307354;Whitmore Wood, Off Snape Hall Road, Whitmore Heath, Baldwins Gate, Staffordshire, England, UK;6300
 4G;234;15;12;57417;18451;193;52.972335328388695;-2.315409891307354;Whitmore Wood, Off Snape Hall Road, Whitmore Heath, Baldwins Gate, Staffordshire, England, UK;3501
 4G;234;15;14;57417;18451;193;52.972335328388695;-2.315409891307354;Whitmore Wood, Off Snape Hall Road, Whitmore Heath, Baldwins Gate, Staffordshire, England, UK;223
@@ -11192,12 +11175,12 @@
 4G;234;15;32;41086;20304;195;53.747673497754164;-0.30582714825868607;Hedon Road A1033, Summergangs, Hull, East Riding of Yorkshire, England, UK;3501
 4G;234;15;34;41086;20304;359;53.747673497754164;-0.30582714825868607;Hedon Road A1033, Summergangs, Hull, East Riding of Yorkshire, England, UK;223
 4G;234;15;38;41086;20304;342;53.747673497754164;-0.30582714825868607;Hedon Road A1033, Summergangs, Hull, East Riding of Yorkshire, England, UK;2850
-4G;234;30;0;25331;20320;158;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;20320;157;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;2;25331;20320;156;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;3;25331;20320;158;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1815
-4G;234;30;4;25331;20320;157;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1815
-4G;234;30;5;25331;20320;156;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1815
+4G;234;30;0;26411;20320;158;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;20320;157;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;20320;156;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;3;26411;20320;158;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1815
+4G;234;30;4;26411;20320;157;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1815
+4G;234;30;5;26411;20320;156;51.74798435357464;-2.187642864882946;Slad Transmitter, Bisley Road, Stroud, Gloucestershire, England, UK;1815
 4G;234;30;0;26411;20322;409;51.63617833152768;-2.022600509226322;Manbys Farm, Flintham Hill, Oaksey, Wiltshire, England, UK [SN16 9SA];1617
 4G;234;30;1;26411;20322;410;51.63617833152768;-2.022600509226322;Manbys Farm, Flintham Hill, Oaksey, Wiltshire, England, UK [SN16 9SA];1617
 4G;234;30;2;26411;20322;408;51.63617833152768;-2.022600509226322;Manbys Farm, Flintham Hill, Oaksey, Wiltshire, England, UK [SN16 9SA];1617
@@ -12175,9 +12158,9 @@
 4G;234;15;10;24738;21999;203;52.05747023064046;-4.551242949051744;South of Bailey Farm, Llandygwydd, Ceredigion, Wales, UK;6300
 4G;234;15;20;24738;21999;201;52.05747023064046;-4.551242949051744;South of Bailey Farm, Llandygwydd, Ceredigion, Wales, UK;6300
 4G;234;15;30;24738;21999;202;52.05747023064046;-4.551242949051744;South of Bailey Farm, Llandygwydd, Ceredigion, Wales, UK;6300
-4G;234;15;10;24738;22014;437;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6300
-4G;234;15;20;24738;22014;435;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6300
-4G;234;15;30;24738;22014;436;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6300
+4G;234;15;10;24738;22014;437;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6300
+4G;234;15;20;24738;22014;435;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6300
+4G;234;15;30;24738;22014;436;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6300
 4G;234;30;0;25281;22012;45;52.80926;-0.51323;Corby Glen Fire Station, Bourne Road A151, Corby Glen, Lincolnshire, England, UK [NG33 4NS];1617
 4G;234;30;1;25281;22012;47;52.80926;-0.51323;Corby Glen Fire Station, Bourne Road A151, Corby Glen, Lincolnshire, England, UK [NG33 4NS];1617
 4G;234;30;2;25281;22012;46;52.80926;-0.51323;Corby Glen Fire Station, Bourne Road A151, Corby Glen, Lincolnshire, England, UK [NG33 4NS];1617
@@ -13559,6 +13542,27 @@
 4G;234;15;230;24611;26024;458;51.41520081253405;-2.4830207973718643;Broadmead Lane, Keynsham, Bath and North East Somerset, West of England, England, UK;9360
 4G;234;15;232;24611;26024;404;51.41520081253405;-2.4830207973718643;Broadmead Lane, Keynsham, Bath and North East Somerset, West of England, England, UK;76
 4G;234;30;2;20271;26028;164;51.427466577740546;-0.9238701313734055;Loddon Valley Police Station, Rushey Way, Lower Earley, Earley, Reading, Berkshire, England, UK;1617
+4G;234;15;10;24606;26044;267;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6300
+4G;234;15;12;24606;26044;324;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3501
+4G;234;15;14;24606;26044;138;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;223
+4G;234;15;16;24606;26044;417;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;1363
+4G;234;15;18;24606;26044;41;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;2850
+4G;234;15;20;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6300
+4G;234;15;22;24606;26044;325;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3501
+4G;234;15;24;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;223
+4G;234;15;26;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;1363
+4G;234;15;28;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;2850
+4G;234;15;30;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6300
+4G;234;15;32;24606;26044;326;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3501
+4G;234;15;34;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;223
+4G;234;15;36;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;1363
+4G;234;15;38;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;2850
+4G;234;15;210;24606;26044;414;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;9360
+4G;234;15;212;24606;26044;429;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;76
+4G;234;15;220;24606;26044;415;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;9360
+4G;234;15;222;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;76
+4G;234;15;230;24606;26044;416;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;9360
+4G;234;15;232;24606;26044;null;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;76
 4G;234;30;6;24363;26092;263;51.37836492929096;-2.3942557722330093;Twerton Park, Freeview Road, Twerton, Bath, Bath and North East Somerset, West of England, England, UK;3350
 4G;234;30;7;24363;26092;261;51.37836492929096;-2.3942557722330093;Twerton Park, Freeview Road, Twerton, Bath, Bath and North East Somerset, West of England, England, UK;3350
 4G;234;30;4;24371;26111;99;51.49699153971424;-3.147646375000477;Dulux Decorator Centre, 2 Ipswich Road, Wentworth Park Trade Centre, Penylan, Cardiff, Wales, UK [CF23 9AN];1815
@@ -13691,6 +13695,18 @@
 4G;234;30;20;26051;26588;165;51.838627094974335;-2.1960150450468063;89 Upton Lane, M5 South, Upton St Leonards, Gloucester, Gloucestershire, England, UK;497
 4G;234;30;0;20271;26602;233;51.42162670523994;-0.8927192911505699;Mole Road, Sindlesham, Wokingham, Berkshire, England, UK;1617
 4G;234;30;2;20271;26602;231;51.42162670523994;-0.8927192911505699;Mole Road, Sindlesham, Wokingham, Berkshire, England, UK;1617
+4G;234;15;10;24723;26606;468;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;6300
+4G;234;15;12;24723;26606;null;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;3501
+4G;234;15;13;24723;26606;418;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;10220
+4G;234;15;20;24723;26606;469;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;6300
+4G;234;15;22;24723;26606;79;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;3501
+4G;234;15;23;24723;26606;417;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;10220
+4G;234;15;30;24723;26606;470;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;6300
+4G;234;15;32;24723;26606;null;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;3501
+4G;234;15;33;24723;26606;419;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;10220
+4G;234;15;210;24723;26606;495;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;9360
+4G;234;15;220;24723;26606;496;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;9360
+4G;234;15;230;24723;26606;497;51.80365860735098;-2.2653675824403763;M5 South, Cross Country Route, Off Colethrop Lane, Haresfield, Stroud, Gloucestershire, England, UK;9360
 4G;234;30;1;20641;26611;404;53.40276901551232;-3.0522676929831505;Lincoln Street, Claughton, Birkenhead, Merseyside, England, UK;1617
 4G;234;30;2;20641;26611;402;53.40276901551232;-3.0522676929831505;Lincoln Street, Claughton, Birkenhead, Merseyside, England, UK;1617
 4G;234;30;5;20641;26611;348;53.40276901551232;-3.0522676929831505;Lincoln Street, Claughton, Birkenhead, Merseyside, England, UK;1815
@@ -15089,12 +15105,12 @@
 4G;234;30;18;24362;34246;312;51.45905631866546;-2.6033579365310895;Senate House, Tyndall Avenue, Tyndall's Park, Bristol, West of England, England, UK;497
 4G;234;30;19;24362;34246;165;51.45905631866546;-2.6033579365310895;Senate House, Tyndall Avenue, Tyndall's Park, Bristol, West of England, England, UK;497
 4G;234;30;20;24362;34246;360;51.45905631866546;-2.6033579365310895;Senate House, Tyndall Avenue, Tyndall's Park, Bristol, West of England, England, UK;497
-4G;234;30;0;26401;34252;411;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1617
-4G;234;30;1;26401;34252;412;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1617
-4G;234;30;2;26401;34252;413;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1617
-4G;234;30;3;26401;34252;411;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1815
-4G;234;30;4;26401;34252;412;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1815
-4G;234;30;5;26401;34252;413;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1815
+4G;234;30;0;26401;34252;411;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1617
+4G;234;30;1;26401;34252;412;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1617
+4G;234;30;2;26401;34252;413;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1617
+4G;234;30;3;26401;34252;411;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1815
+4G;234;30;4;26401;34252;412;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1815
+4G;234;30;5;26401;34252;413;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1815
 4G;234;30;0;22571;34290;434;51.41987610334556;-1.002008244395256;Reading to Basingstoke Line, M4, Reading, Berkshire, England, UK;1617
 4G;234;30;2;22571;34290;433;51.41987610334556;-1.002008244395256;Reading to Basingstoke Line, M4, Reading, Berkshire, England, UK;1617
 4G;234;30;0;26101;34371;104;52.6736226253026;-2.122003175318241;9 Station Road, Four Ashes, South Staffordshire, England, UK;1617
@@ -15370,8 +15386,8 @@
 4G;234;30;18;20241;41841;null;51.88049986249169;-0.37575150569755594;London Luton Airport DAS System, Airport Way, Wigmore, Luton, Bedfordshire, England, UK [LU2 9NQ];497
 4G;234;30;19;20241;41841;null;51.88049986249169;-0.37575150569755594;London Luton Airport DAS System, Airport Way, Wigmore, Luton, Bedfordshire, England, UK [LU2 9NQ];497
 4G;234;30;20;20241;41841;null;51.88049986249169;-0.37575150569755594;London Luton Airport DAS System, Airport Way, Wigmore, Luton, Bedfordshire, England, UK [LU2 9NQ];497
-4G,234;30;15;24570;41925;null;51.60236;-0.26411;Watling Avenue, Burnt Oak, Barnet, Greater London, England, UK;3026
-4G,234;30;24;24570;41925;261;51.60236;-0.26411;Watling Avenue, Burnt Oak, Barnet, Greater London, England, UK;1791
+4G;234;30;15;24570;41925;null;51.60236;-0.26411;Watling Avenue, Burnt Oak, Barnet, Greater London, England, UK;3026
+4G;234;30;24;24570;41925;261;51.60236;-0.26411;Watling Avenue, Burnt Oak, Barnet, Greater London, England, UK;1791
 4G;234;30;24;24360;42176;396;51.4574191480447;-2.58876717225623;BT Street Hub, TSB, Merchant Street, Broadmead, Bristol, West of England, England, UK;1791
 4G;234;30;24;24672;42179;351;53.40476184573703;-2.991920124863086;BT Street Hub, Liverpool James Street Railway Station, James Street A5039, City Centre, Liverpool, Merseyside, England, UK;1791
 4G;234;30;15;26050;42289;291;51.86588853745584;-2.2451450675725937;BT Street Hub, TK Maxx, 22-26 Northgate Street, Gloucester, Gloucestershire, England, UK;3026
@@ -15912,8 +15928,8 @@
 4G;234;20;1;2483;53498;193;;;-;1363
 4G;234;20;7;2483;53498;238;;;-;6175
 4G;234;20;92;2483;53498;394;;;-;9360
-4G;234;20;0;2127;53502;465;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1363
-4G;234;20;2;2127;53502;115;51.563119, -1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];9360
+4G;234;20;0;2127;53502;465;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];1363
+4G;234;20;2;2127;53502;115;51.563119;-1.785184;The Lock, Fleming Way, Swindon, Wiltshire, England, UK [SN1 2NG];9360
 4G;234;20;1;1058;53584;97;;;Unlocated Tower | Commit Tower Locations at github.com/ExperiencersInternational/NetMonsterUKDatabase;1363
 4G;234;20;2;1058;53584;467;;;Unlocated Tower | Commit Tower Locations at github.com/ExperiencersInternational/NetMonsterUKDatabase;1363
 4G;234;20;93;1058;53584;407;;;Unlocated Tower | Commit Tower Locations at github.com/ExperiencersInternational/NetMonsterUKDatabase;9360
@@ -17346,15 +17362,15 @@
 4G;234;10;110;16609;114271;428;51.419101869753305;-3.2838720828294754;3 Port Rd East A4050, Colcot, Barry, Glamorgan, Wales, UK;6400
 4G;234;10;112;16609;114271;353;51.419101869753305;-3.2838720828294754;3 Port Rd East A4050, Colcot, Barry, Glamorgan, Wales, UK;3725
 4G;234;10;114;16609;114271;407;51.419101869753305;-3.2838720828294754;3 Port Rd East A4050, Colcot, Barry, Glamorgan, Wales, UK;347
-4G;234;10;110;16624;114287;473;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;6400
-4G;234;10;112;16624;114287;473;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;3725
-4G;234;10;114;16624;114287;452;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;347
-4G;234;10;120;16624;114287;471;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;6400
-4G;234;10;122;16624;114287;471;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;3725
-4G;234;10;124;16624;114287;450;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;347
-4G;234;10;130;16624;114287;472;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;6400
-4G;234;10;132;16624;114287;472;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;3725
-4G;234;10;134;16624;114287;451;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;347
+4G;234;10;110;17072;114287;473;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;6400
+4G;234;10;112;17072;114287;473;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;3725
+4G;234;10;114;17072;114287;452;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;347
+4G;234;10;120;17072;114287;471;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;6400
+4G;234;10;122;17072;114287;471;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;3725
+4G;234;10;124;17072;114287;450;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;347
+4G;234;10;130;17072;114287;472;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;6400
+4G;234;10;132;17072;114287;472;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;3725
+4G;234;10;134;17072;114287;451;51.7554477793246;-2.3130790516734123;34 Grove Lane, Great Oldbury, Stonehouse, Gloucestershire, England, UK;347
 4G;234;10;110;16624;114288;85;51.669051092393055;-2.409795820713043;M5 North, Lower Wick, Gloucestershire, England, UK;6400
 4G;234;10;112;16624;114288;85;51.669051092393055;-2.409795820713043;M5 North, Lower Wick, Gloucestershire, England, UK;3725
 4G;234;10;114;16624;114288;85;51.669051092393055;-2.409795820713043;M5 North, Lower Wick, Gloucestershire, England, UK;347
@@ -17943,15 +17959,15 @@
 4G;234;10;215;17072;116669;84;51.90422304298455;-2.0800581201910973;STS Tyre Pros, Swindon Road A4019, St Paul's, Cheltenham, Gloucestershire, England, UK;37900
 4G;234;10;225;17072;116669;85;51.90422304298455;-2.0800581201910973;STS Tyre Pros, Swindon Road A4019, St Paul's, Cheltenham, Gloucestershire, England, UK;37900
 4G;234;10;235;17072;116669;86;51.90422304298455;-2.0800581201910973;STS Tyre Pros, Swindon Road A4019, St Paul's, Cheltenham, Gloucestershire, England, UK;37900
-4G;234;10;110;16624;117011;368;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6400
-4G;234;10;112;16624;117011;368;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;3725
-4G;234;10;114;16624;117011;368;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;347
-4G;234;10;120;16624;117011;366;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6400
-4G;234;10;122;16624;117011;366;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;3725
-4G;234;10;124;16624;117011;366;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;347
-4G;234;10;130;16624;117011;367;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6400
-4G;234;10;132;16624;117011;367;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;3725
-4G;234;10;134;16624;117011;367;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;347
+4G;234;10;110;17072;117011;368;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6400
+4G;234;10;112;17072;117011;368;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;3725
+4G;234;10;114;17072;117011;368;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;347
+4G;234;10;120;17072;117011;366;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6400
+4G;234;10;122;17072;117011;366;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;3725
+4G;234;10;124;17072;117011;366;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;347
+4G;234;10;130;17072;117011;367;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6400
+4G;234;10;132;17072;117011;367;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;3725
+4G;234;10;134;17072;117011;367;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;347
 4G;234;10;110;16625;117046;232;51.50580443921175;-2.5519153475761414;Filton Lane, Gifford Court, Harry Stoke, Stoke Gifford, South Gloucestershire, West of England, England, UK [Cornerstone];6400
 4G;234;10;112;16625;117046;232;51.50580443921175;-2.5519153475761414;Filton Lane, Gifford Court, Harry Stoke, Stoke Gifford, South Gloucestershire, West of England, England, UK [Cornerstone];3725
 4G;234;10;114;16625;117046;232;51.50580443921175;-2.5519153475761414;Filton Lane, Gifford Court, Harry Stoke, Stoke Gifford, South Gloucestershire, West of England, England, UK [Cornerstone];347
@@ -18359,18 +18375,18 @@
 4G;234;10;130;49809;120673;196;52.19394942948659;-2.233826480805874;Hardwicke Close, Worcester, Worcestershire, England, UK;6400
 4G;234;10;132;49809;120673;196;52.19394942948659;-2.233826480805874;Hardwicke Close, Worcester, Worcestershire, England, UK;3725
 4G;234;10;134;49809;120673;196;52.19394942948659;-2.233826480805874;Hardwicke Close, Worcester, Worcestershire, England, UK;347
-4G;234;10;110;16544;120710;32;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;6400
-4G;234;10;112;16544;120710;479;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;3725
-4G;234;10;114;16544;120710;250;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;347
-4G;234;10;116;16544;120710;250;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;1226
-4G;234;10;120;16544;120710;30;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;6400
-4G;234;10;122;16544;120710;477;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;3725
-4G;234;10;124;16544;120710;251;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;347
-4G;234;10;126;16544;120710;251;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;1226
-4G;234;10;130;16544;120710;31;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;6400
-4G;234;10;132;16544;120710;478;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;3725
-4G;234;10;134;16544;120710;249;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;347
-4G;234;10;136;16544;120710;249;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;1226
+4G;234;10;110;17072;120710;32;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;6400
+4G;234;10;112;17072;120710;479;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;3725
+4G;234;10;114;17072;120710;250;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;347
+4G;234;10;116;17072;120710;250;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;1226
+4G;234;10;120;17072;120710;30;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;6400
+4G;234;10;122;17072;120710;477;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;3725
+4G;234;10;124;17072;120710;251;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;347
+4G;234;10;126;17072;120710;251;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;1226
+4G;234;10;130;17072;120710;31;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;6400
+4G;234;10;132;17072;120710;478;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;3725
+4G;234;10;134;17072;120710;249;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;347
+4G;234;10;136;17072;120710;249;51.76817248524062;-2.2383802011609077;Randwick Transmitter, Randwick Road, Whiteshill, Stroud, Gloucestershire, England, UK;1226
 4G;234;10;110;16625;120894;431;51.49366721519656;-2.5829602405428886;Horfield Sports Centre, Bristol, West of England, England, UK;6400
 4G;234;10;112;16625;120894;302;51.49366721519656;-2.5829602405428886;Horfield Sports Centre, Bristol, West of England, England, UK;3725
 4G;234;10;114;16625;120894;137;51.49366721519656;-2.5829602405428886;Horfield Sports Centre, Bristol, West of England, England, UK;347
@@ -18478,9 +18494,9 @@
 4G;234;10;110;16816;122000;115;52.05747023064046;-4.551242949051744;South of Bailey Farm, Llandygwydd, Ceredigion, Wales, UK;6400
 4G;234;10;120;16816;122000;185;52.05747023064046;-4.551242949051744;South of Bailey Farm, Llandygwydd, Ceredigion, Wales, UK;6400
 4G;234;10;130;16816;122000;137;52.05747023064046;-4.551242949051744;South of Bailey Farm, Llandygwydd, Ceredigion, Wales, UK;6400
-4G;234;10;110;16816;122015;203;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6400
-4G;234;10;120;16816;122015;201;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6400
-4G;234;10;130;16816;122015;202;52.014165,-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6400
+4G;234;10;110;16816;122015;203;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6400
+4G;234;10;120;16816;122015;201;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6400
+4G;234;10;130;16816;122015;202;52.014165;-4.4826137;Capel Iwan Road, Dolybryn, Carmarthenshire, Wales, UK [SA38 9LP];6400
 4G;234;10;110;16625;122105;465;51.417390005757284;-2.508299569834947;Broadlands Academy, Saint Francis Road, Keynsham, Bath and North East Somerset, West of England, England, UK;6400
 4G;234;10;114;16625;122105;465;51.417390005757284;-2.508299569834947;Broadlands Academy, Saint Francis Road, Keynsham, Bath and North East Somerset, West of England, England, UK;347
 4G;234;10;120;16625;122105;466;51.417390005757284;-2.508299569834947;Broadlands Academy, Saint Francis Road, Keynsham, Bath and North East Somerset, West of England, England, UK;6400
@@ -18767,6 +18783,30 @@
 4G;234;10;130;16625;124110;338;51.459212602813984;-2.599889002740383;St Michael's Hospital, Southwell Street, Tyndall's Park, Bristol, West of England, England, UK;6400
 4G;234;10;132;16625;124110;338;51.459212602813984;-2.599889002740383;St Michael's Hospital, Southwell Street, Tyndall's Park, Bristol, West of England, England, UK;3725
 4G;234;10;134;16625;124110;338;51.459212602813984;-2.599889002740383;St Michael's Hospital, Southwell Street, Tyndall's Park, Bristol, West of England, England, UK;347
+4G;234;10;115;16609;124115;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;39250
+4G;234;10;117;16609;124115;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;39448
+4G;234;10;119;16609;124115;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;38100
+4G;234;10;125;16609;124115;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;39250
+4G;234;10;127;16609;124115;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;39448
+4G;234;10;129;16609;124115;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;38100
+4G;234;10;135;16609;124115;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;39250
+4G;234;10;137;16609;124115;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;39448
+4G;234;10;139;16609;124115;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;38100
+4G;234;10;215;16609;124115;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;37900
+4G;234;10;225;16609;124115;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;37900
+4G;234;10;235;16609;124115;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;37900
+4G;234;10;110;16609;124116;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;6400
+4G;234;10;112;16609;124116;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;3725
+4G;234;10;114;16609;124116;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;347
+4G;234;10;116;16609;124116;101;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;1226
+4G;234;10;120;16609;124116;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;6400
+4G;234;10;122;16609;124116;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;3725
+4G;234;10;124;16609;124116;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;347
+4G;234;10;126;16609;124116;100;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;1226
+4G;234;10;130;16609;124116;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;6400
+4G;234;10;132;16609;124116;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;3725
+4G;234;10;134;16609;124116;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;347
+4G;234;10;136;16609;124116;99;51.350188194508775;-2.971865125000477;23 Wooler Rd, Weston-super-mare, North Somerset, England, UK;1226
 4G;234;10;115;16609;124140;168;51.399682362187924;-2.6466278359293938;70 Dundry Lane, Dundry, North Somerset, England, UK [Cornerstone];39250
 4G;234;10;117;16609;124140;168;51.399682362187924;-2.6466278359293938;70 Dundry Lane, Dundry, North Somerset, England, UK [Cornerstone];39448
 4G;234;10;119;16609;124140;168;51.399682362187924;-2.6466278359293938;70 Dundry Lane, Dundry, North Somerset, England, UK [Cornerstone];38100
@@ -18999,6 +19039,24 @@
 4G;234;10;122;17072;125484;43;51.868314;-2.173596;Cornerstone Chosen Hill Transmitter, Churchdown, Gloucester, Gloucestershire, England, UK [GL3 2LQ];3725
 4G;234;10;130;17072;125484;44;51.868314;-2.173596;Cornerstone Chosen Hill Transmitter, Churchdown, Gloucester, Gloucestershire, England, UK [GL3 2LQ];6400
 4G;234;10;132;17072;125484;44;51.868314;-2.173596;Cornerstone Chosen Hill Transmitter, Churchdown, Gloucester, Gloucestershire, England, UK [GL3 2LQ];3725
+4G;234;10;114;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;347
+4G;234;10;115;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;39250
+4G;234;10;116;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;1226
+4G;234;10;117;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;39448
+4G;234;10;119;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;38100
+4G;234;10;124;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;347
+4G;234;10;125;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;39250
+4G;234;10;126;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;1226
+4G;234;10;127;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;39448
+4G;234;10;129;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;38100
+4G;234;10;134;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;347
+4G;234;10;135;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;39250
+4G;234;10;136;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;1226
+4G;234;10;137;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;39448
+4G;234;10;139;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;38100
+4G;234;10;215;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;37900
+4G;234;10;225;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;37900
+4G;234;10;235;17072;125502;null;51.888015488588124;-2.186448946595192;The Hare and Hounds, Cheltenham Road East B4063, Churchdown, Gloucestershire, England, UK;37900
 4G;234;10;114;17073;125518;351;51.59187202005792;-2.7532117813825607;Caldicot AFC, Jubilee Way, Caldicot, Monmouthshire, Wales, UK;347
 4G;234;10;115;17073;125518;351;51.59187202005792;-2.7532117813825607;Caldicot AFC, Jubilee Way, Caldicot, Monmouthshire, Wales, UK;39250
 4G;234;10;116;17073;125518;351;51.59187202005792;-2.7532117813825607;Caldicot AFC, Jubilee Way, Caldicot, Monmouthshire, Wales, UK;1226
@@ -19157,6 +19215,30 @@
 4G;234;10;126;16625;126027;153;51.41520081253405;-2.4830207973718643;Broadmead Lane, Keynsham, Bath and North East Somerset, West of England, England, UK;1226
 4G;234;10;134;16625;126027;155;51.41520081253405;-2.4830207973718643;Broadmead Lane, Keynsham, Bath and North East Somerset, West of England, England, UK;347
 4G;234;10;136;16625;126027;155;51.41520081253405;-2.4830207973718643;Broadmead Lane, Keynsham, Bath and North East Somerset, West of England, England, UK;1226
+4G;234;10;114;16609;126046;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;347
+4G;234;10;115;16609;126046;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;39250
+4G;234;10;116;16609;126046;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;1226
+4G;234;10;117;16609;126046;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;39448
+4G;234;10;119;16609;126046;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;38100
+4G;234;10;124;16609;126046;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;347
+4G;234;10;125;16609;126046;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;39250
+4G;234;10;126;16609;126046;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;1226
+4G;234;10;127;16609;126046;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;39448
+4G;234;10;129;16609;126046;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;38100
+4G;234;10;134;16609;126046;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;347
+4G;234;10;135;16609;126046;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;39250
+4G;234;10;136;16609;126046;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;1226
+4G;234;10;137;16609;126046;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;39448
+4G;234;10;139;16609;126046;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;38100
+4G;234;10;215;16609;126046;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;37900
+4G;234;10;225;16609;126046;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;37900
+4G;234;10;235;16609;126046;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;37900
+4G;234;10;110;16609;126047;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6400
+4G;234;10;112;16609;126047;9;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3725
+4G;234;10;120;16609;126047;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6400
+4G;234;10;122;16609;126047;11;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3725
+4G;234;10;130;16609;126047;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;6400
+4G;234;10;132;16609;126047;10;51.35930350165513;-2.9699010774493217;5 Worlebury Hill Rd, Worlebury, Weston-super-mare, North Somerset, England, UK;3725
 4G;234;10;124;17072;126228;452;51.90374561229604;-2.1344057098031044;Hayden STW, Cheltenham, Gloucestershire, England, UK;347
 4G;234;10;125;17072;126228;452;51.90374561229604;-2.1344057098031044;Hayden STW, Cheltenham, Gloucestershire, England, UK;39250
 4G;234;10;126;17072;126228;452;51.90374561229604;-2.1344057098031044;Hayden STW, Cheltenham, Gloucestershire, England, UK;1226
@@ -24587,6 +24669,7 @@
 4G;234;10;135;5088;602183;404;51.46894029594174;-0.5705491080880165;2 Ham Ln, Ham Island, Old Windsor, Windsor, Berkshire, England, UK;347
 4G;234;10;136;5088;602183;404;51.46894029594174;-0.5705491080880165;2 Ham Ln, Ham Island, Old Windsor, Windsor, Berkshire, England, UK;39250
 4G;234;10;137;5088;602183;404;51.46894029594174;-0.5705491080880165;2 Ham Ln, Ham Island, Old Windsor, Windsor, Berkshire, England, UK;39448
+4G;234;10;114;3606;802675;4;51.86561557825906;-2.2452138620020397;The New Inn, 16 Northgate Street, Gloucester, Gloucestershire, England, UK [GL1 1SE];1228
 4G;234;10;110;16544;1010406;99;51.56123258067248;-1.7227037250995636;Dorcan Business Village, 200 Murdock Road, Dorcan, Swindon, Wiltshire, England, UK [SN3 5HY];6400
 4G;234;10;114;16544;1010406;166;51.56123258067248;-1.7227037250995636;Dorcan Business Village, 200 Murdock Road, Dorcan, Swindon, Wiltshire, England, UK [SN3 5HY];347
 4G;234;10;120;16544;1010406;100;51.56123258067248;-1.7227037250995636;Dorcan Business Village, 200 Murdock Road, Dorcan, Swindon, Wiltshire, England, UK [SN3 5HY];6400
@@ -32380,8 +32463,6 @@
 4G;234;15;32;57382;34795;332;54.7716085822221;-2.82765548676252;West Coast Main Line, Calthwaite, Cumbria, England, UK;3501
 4G;234;30;0;25571;18207;162;54.7752692800737;-2.85799328237772;Unnamed Road, Carlisle, Cumbria, England, UK;1617
 4G;234;30;1;25571;18207;164;54.7752692800737;-2.85799328237772;Unnamed Road, Carlisle, Cumbria, England, UK;1617
-4G;234;20;6;7401;6428;442;54.7752692800737;-2.85799328237772;Unnamed Road, Carlisle, Cumbria, England, UK;6175
-4G;234;20;7;7401;6428;242;54.7752692800737;-2.85799328237772;Unnamed Road, Carlisle, Cumbria, England, UK;6175
 4G;234;15;15;41071;511355;31;54.7753166586924;-1.59057810902596;Bede Lodge, Redhills Ln, Durham, UK;223
 4G;234;15;20;41071;511355;391;54.7753166586924;-1.59057810902596;Bede Lodge, Redhills Ln, Durham, UK;6300
 4G;234;15;30;41071;511355;30;54.7753166586924;-1.59057810902596;Bede Lodge, Redhills Ln, Durham, UK;6300
