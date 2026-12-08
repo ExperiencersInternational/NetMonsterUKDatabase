@@ -1475,6 +1475,8 @@
 4G;234;15;32;24737;1849;312;51.51822;-2.2548118;M4 East, Littleton Drew, Wiltshire, England, UK;3501
 4G;234;15;34;24737;1849;114;51.51822;-2.2548118;M4 East, Littleton Drew, Wiltshire, England, UK;223
 4G;234;15;38;24737;1849;399;51.51822;-2.2548118;M4 East, Littleton Drew, Wiltshire, England, UK;2850
+4G;234;15;10;24723;1851;33;51.71973388625793;-2.090344727039337;Emmerson Lane, Cirencester, Gloucestershire, England, UK;6300
+4G;234;15;20;24723;1851;131;51.71973388625793;-2.090344727039337;Emmerson Lane, Cirencester, Gloucestershire, England, UK;6300
 4G;234;20;72;3094;1851;105;53.7273815375861;-2.67281692475081;Brownedge Rd, Bamber Bridge, Preston PR5, Brownedge Rd, Bamber Bridge, Preston, Lancashire, England, UK;99
 4G;234;15;10;24581;1859;81;51.46413697006757;-1.2748462334275246;2 Oareborough Ln, Hermitage, Thatcham, West Berkshire, England, UK;6300
 4G;234;15;20;24581;1859;82;51.46413697006757;-1.2748462334275246;2 Oareborough Ln, Hermitage, Thatcham, West Berkshire, England, UK;6300
@@ -2894,6 +2896,12 @@
 4G;234;15;12;24723;4158;266;51.71453033190051;-2.1708860993385315;Hyde House Cottage, Knapp Ln, Hyde, Chalford, Stroud, Gloucestershire, England, UK;3501
 4G;234;15;30;24723;4158;211;51.71453033190051;-2.1708860993385315;Hyde House Cottage, Knapp Ln, Hyde, Chalford, Stroud, Gloucestershire, England, UK;6300
 4G;234;15;32;24723;4158;265;51.71453033190051;-2.1708860993385315;Hyde House Cottage, Knapp Ln, Hyde, Chalford, Stroud, Gloucestershire, England, UK;3501
+4G;234;15;10;24723;4167;257;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;6300
+4G;234;15;12;24723;4167;null;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;3501
+4G;234;15;20;24723;4167;255;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;6300
+4G;234;15;22;24723;4167;378;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;3501
+4G;234;15;30;24723;4167;256;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;6300
+4G;234;15;32;24723;4167;null;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;3501
 4G;234;20;1;3075;4172;331;53.4206013904083;-2.86673057824373;9 Liverpool Rd, Page Moss, Liverpool, Merseyside, England, UK;1363
 4G;234;20;1;2141;4178;481;51.47658756249697;-2.7951937168836594;36 Weatherly Dr, Portishead, Bristol, West of England, England, UK;1363
 4G;234;20;7;2141;4178;244;51.47658756249697;-2.7951937168836594;36 Weatherly Dr, Portishead, Bristol, West of England, England, UK;6175
@@ -2912,7 +2920,9 @@
 4G;234;20;1;2287;4196;169;51.405006351706405;-2.545270510017872;Keynes Farm, Staunton Lane, Queen Charlton, Bath and North East Somerset, West of England, England, UK;1363
 4G;234;20;71;2501;4197;43;52.503300328590726;-1.8314522132277486;269 Bromford Lane A4040, Hodge Hill, Birmingham, West Midlands, England, UK;76
 4G;234;15;10;24723;4213;438;51.71353882393011;-2.0484328642487526;Hailey Wood Sawmill, Cirencester, Gloucestershire, England, UK;6300
+4G;234;15;12;24723;4213;230;51.71353882393011;-2.0484328642487526;Hailey Wood Sawmill, Cirencester, Gloucestershire, England, UK;3501
 4G;234;15;30;24723;4213;440;51.71353882393011;-2.0484328642487526;Hailey Wood Sawmill, Cirencester, Gloucestershire, England, UK;6300
+4G;234;15;32;24723;4213;228;51.71353882393011;-2.0484328642487526;Hailey Wood Sawmill, Cirencester, Gloucestershire, England, UK;3501
 4G;234;15;10;24626;4215;218;51.319862;-2.207180;St Stephens Place Car Park, St Stephens Place, Trowbridge, Wiltshire, England, UK;6300
 4G;234;15;12;24626;4215;218;51.319862;-2.207180;St Stephens Place Car Park, St Stephens Place, Trowbridge, Wiltshire, England, UK;3501
 4G;234;15;14;24626;4215;218;51.319862;-2.207180;St Stephens Place Car Park, St Stephens Place, Trowbridge, Wiltshire, England, UK;223
@@ -3278,7 +3288,7 @@
 4G;234;15;38;24723;5116;271;51.916770741332826;-2.1233144402503967;Old Mill Road, Springbank, Cheltenham, Gloucestershire, England, UK;2850
 4G;234;15;12;57374;5122;210;52.455898045000865;-1.9468840956687927;Kendal Tower, 60 Malins Road, Harborne, Birmingham, West Midlands, England, UK;3501
 4G;234;20;0;2145;5125;381;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;1363
-4G;234;20;2;2145;5125;455;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;1363
+4G;234;20;2;2145;5125;200;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;1363
 4G;234;20;6;2145;5125;180;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6175
 4G;234;20;8;2145;5125;17;51.73421639299009;-2.2860169038176537;Stanley Downton Road, Leonard Stanley, Stonehouse, Gloucestershire, England, UK;6175
 4G;234;15;10;57351;5125;267;53.66874612643;-2.6892501488328;Oak Tree Lodge, Runshaw Ln, Euxton, Chorley, Lancashire, England, UK;6300
@@ -5414,7 +5424,7 @@
 4G;234;20;2;2301;9218;293;52.14631476780956;-2.2914644703269005;Worcester Road A449, Newland, Malvern, Worcestershire, England, UK;1363
 4G;234;20;73;2301;9218;29;52.14631476780956;-2.2914644703269005;Worcester Road A449, Newland, Malvern, Worcestershire, England, UK;99
 4G;234;20;0;2145;9232;4;51.76899369905004;-2.319139838218689;42 Grove Lane, Whitminster, Gloucestershire, England, UK;1363
-4G;234;20;1;2145;9232;29;51.76899369905004;-2.319139838218689;42 Grove Lane, Whitminster, Gloucestershire, England, UK;1363
+4G;234;20;1;2145;9232;8;51.76899369905004;-2.319139838218689;42 Grove Lane, Whitminster, Gloucestershire, England, UK;1363
 4G;234;20;2;2145;9232;342;51.76899369905004;-2.319139838218689;42 Grove Lane, Whitminster, Gloucestershire, England, UK;1363
 4G;234;20;6;2145;9232;177;51.76899369905004;-2.319139838218689;42 Grove Lane, Whitminster, Gloucestershire, England, UK;6175
 4G;234;20;7;2145;9232;466;51.76899369905004;-2.319139838218689;42 Grove Lane, Whitminster, Gloucestershire, England, UK;6175
@@ -6758,6 +6768,7 @@
 4G;234;15;10;57418;10859;411;53.23180780168292;-2.5937018170952797;Sandiway Full Gospel Church, 33 St John's Way, Sandiway, Cuddington, Cheshire, England, UK;6300
 4G;234;30;7;23541;10863;315;51.4973534727566;-0.17432145774364471;Science Museum, 64 Exhibition Road, Brompton, Kensington and Chelsea, Greater London, England, UK;3350
 4G;234;30;10;23541;10863;315;51.4973534727566;-0.17432145774364471;Science Museum, 64 Exhibition Road, Brompton, Kensington and Chelsea, Greater London, England, UK;3179
+4G;234;20;0;2384;10867;57;51.58921995242314;-2.2931187227368355;Beech Lane, A46, Hawkesbury Upton, South Gloucestershire, West of England, England, UK;1363
 4G;234;20;6;2384;10867;30;51.58921995242314;-2.2931187227368355;Beech Lane, A46, Hawkesbury Upton, South Gloucestershire, West of England, England, UK;6175
 4G;234;30;0;24672;10881;76;53.4027194435178;-2.97021321952343;22 Hope St, Liverpool, Merseyside, England, UK;1617
 4G;234;30;2;24672;10881;75;53.4027194435178;-2.97021321952343;22 Hope St, Liverpool, Merseyside, England, UK;1617
@@ -8275,10 +8286,13 @@
 4G;234;15;32;24610;14293;385;51.58445346528667;-2.81942680478096;Vinegar Hill, Undy, Monmouthshire, Wales, UK;3501
 4G;234;15;34;24610;14293;379;51.58445346528667;-2.81942680478096;Vinegar Hill, Undy, Monmouthshire, Wales, UK;223
 4G;234;15;38;24610;14293;382;51.58445346528667;-2.81942680478096;Vinegar Hill, Undy, Monmouthshire, Wales, UK;2850
+4G;234;15;13;24610;14316;343;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;10020
 4G;234;15;14;24610;14316;343;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;223
 4G;234;15;18;24610;14316;343;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;2850
+4G;234;15;23;24610;14316;342;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;10020
 4G;234;15;24;24610;14316;342;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;223
 4G;234;15;28;24610;14316;342;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;2850
+4G;234;15;33;24610;14316;344;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;10020
 4G;234;15;34;24610;14316;344;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;223
 4G;234;15;38;24610;14316;344;51.688295519750945;-2.3465261980891228;The Firs, 1 Drake Ln, Cam, Dursley, Gloucestershire, England, UK;2850
 4G;234;30;0;24373;14356;210;51.59106164;-2.99250895;Newport County Court and Family Court, Clarence Place B4591, Barnardtown, Newport, Wales, UK [NP19 7AB];1617
@@ -8556,8 +8570,10 @@
 4G;234;15;18;24611;14723;254;51.444025060668594;-2.5849524512887;8 St Luke's Rd, Bristol, West of England, England, UK;2850
 4G;234;15;34;24611;14723;252;51.444025060668594;-2.5849524512887;8 St Luke's Rd, Bristol, West of England, England, UK;223
 4G;234;15;14;24610;14743;327;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;223
+4G;234;15;16;24610;14743;468;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;1363
 4G;234;15;18;24610;14743;354;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;2850
 4G;234;15;24;24610;14743;328;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;223
+4G;234;15;26;24610;14743;469;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;1363
 4G;234;15;28;24610;14743;355;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;2850
 4G;234;15;34;24610;14743;329;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;223
 4G;234;15;36;24610;14743;470;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;1363
@@ -8632,6 +8648,7 @@
 4G;234;15;20;57345;14826;442;52.69523234111009;-2.1250729635357857;Off Watling Street A5, Water Eaton, South Staffordshire, England, UK;6300
 4G;234;15;24;57345;14826;443;52.69523234111009;-2.1250729635357857;Off Watling Street A5, Water Eaton, South Staffordshire, England, UK;223
 4G;234;15;32;57345;14826;441;52.69523234111009;-2.1250729635357857;Off Watling Street A5, Water Eaton, South Staffordshire, England, UK;3501
+4G;234;15;12;24610;14830;117;51.58559820943143;-2.326919585466385;The Tithe Barn, 2 Cotswold Way, Hawkesbury Upton, Gloucestershire, England, UK;3501
 4G;234;15;32;24610;14830;119;51.58559820943143;-2.326919585466385;The Tithe Barn, 2 Cotswold Way, Hawkesbury Upton, Gloucestershire, England, UK;3501
 4G;234;30;2;24541;14832;471;51.48683829304854;-0.2505340799689293;Fuller's Brewery, 160 Chiswick Lane South, Chiswick, Hounslow, Greater London, England, UK;1617
 4G;234;30;9;24541;14832;472;51.48683829304854;-0.2505340799689293;Fuller's Brewery, 160 Chiswick Lane South, Chiswick, Hounslow, Greater London, England, UK;3179
@@ -9513,6 +9530,12 @@
 4G;234;30;2;26391;16076;366;51.598354686207756;-2.510904036462307;Abbey Lane, Thornbury, South Gloucestershire, West of England, England, UK;1617
 4G;234;30;4;26391;16076;174;51.598354686207756;-2.510904036462307;Abbey Lane, Thornbury, South Gloucestershire, West of England, England, UK;1815
 4G;234;30;13;26390;16076;220;51.598354686207756;-2.510904036462307;Abbey Lane, Thornbury, South Gloucestershire, West of England, England, UK;6225
+4G;234;30;0;26391;16077;477;51.63584745242554;-2.145436239901872;Great Tythe Barn & Tythe House, Newnton Road B4014, Tetbury, Cotswolds District, Gloucestershire, West of England, England, UK;1617
+4G;234;30;1;26391;16077;479;51.63584745242554;-2.145436239901872;Great Tythe Barn & Tythe House, Newnton Road B4014, Tetbury, Cotswolds District, Gloucestershire, West of England, England, UK;1617
+4G;234;30;2;26391;16077;478;51.63584745242554;-2.145436239901872;Great Tythe Barn & Tythe House, Newnton Road B4014, Tetbury, Cotswolds District, Gloucestershire, West of England, England, UK;1617
+4G;234;30;12;26390;16077;194;51.63584745242554;-2.145436239901872;Great Tythe Barn & Tythe House, Newnton Road B4014, Tetbury, Cotswolds District, Gloucestershire, West of England, England, UK;6225
+4G;234;30;13;26390;16077;192;51.63584745242554;-2.145436239901872;Great Tythe Barn & Tythe House, Newnton Road B4014, Tetbury, Cotswolds District, Gloucestershire, West of England, England, UK;6225
+4G;234;30;14;26390;16077;193;51.63584745242554;-2.145436239901872;Great Tythe Barn & Tythe House, Newnton Road B4014, Tetbury, Cotswolds District, Gloucestershire, West of England, England, UK;6225
 4G;234;30;0;25321;16079;293;51.54069138191565;-2.4168604239821434;Yate Leisure Centre, Kennedy Way A432, Yate, South Gloucestershire, West of England, England, UK;1617
 4G;234;30;3;25321;16079;174;51.54069138191565;-2.4168604239821434;Yate Leisure Centre, Kennedy Way A432, Yate, South Gloucestershire, West of England, England, UK;1815
 4G;234;30;12;25320;16079;257;51.54069138191565;-2.4168604239821434;Yate Leisure Centre, Kennedy Way A432, Yate, South Gloucestershire, West of England, England, UK;6225
@@ -9765,7 +9788,7 @@
 4G;234;30;5;26391;16790;56;51.69454079935601;-2.389044240117073;Oldhill Lane, Stinchcombe, Dursley, Gloucestershire, England, UK;1815
 4G;234;30;12;26390;16790;317;51.69454079935601;-2.389044240117073;Oldhill Lane, Stinchcombe, Dursley, Gloucestershire, England, UK;6225
 4G;234;30;14;26390;16790;315;51.69454079935601;-2.389044240117073;Oldhill Lane, Stinchcombe, Dursley, Gloucestershire, England, UK;6225
-4G;234;30;1;26411;16791;null;51.693343519927055;-2.0613624528050423;Sandpool Ln, Cirencester, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;16791;365;51.693343519927055;-2.0613624528050423;Sandpool Ln, Cirencester, Gloucestershire, England, UK;1617
 4G;234;30;12;26410;16791;101;51.693343519927055;-2.0613624528050423;Sandpool Ln, Cirencester, Gloucestershire, England, UK;6225
 4G;234;30;13;26410;16791;99;51.693343519927055;-2.0613624528050423;Sandpool Ln, Cirencester, Gloucestershire, England, UK;6225
 4G;234;30;0;26391;16792;252;51.66744;-2.33908;Ashen Plains Wood, Breakheart Hill, Dursley, Gloucestershire, England, UK [GL11 6EF];1617
@@ -9855,15 +9878,15 @@
 4G;234;30;12;26390;16805;21;51.66578;-2.30721;Symonds Hall Farm, B4058, Dursley, Gloucestershire, England, UK [GL12 7PT];6225
 4G;234;30;13;26390;16805;22;51.66578;-2.30721;Symonds Hall Farm, B4058, Dursley, Gloucestershire, England, UK [GL12 7PT];6225
 4G;234;30;14;26390;16805;23;51.66578;-2.30721;Symonds Hall Farm, B4058, Dursley, Gloucestershire, England, UK [GL12 7PT];6225
-4G;234;30;0;25331;16807;245;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;16807;243;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1617
-4G;234;30;2;25331;16807;244;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1617
-4G;234;30;3;25331;16807;245;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1815
-4G;234;30;4;25331;16807;243;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1815
-4G;234;30;5;25331;16807;244;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1815
-4G;234;30;18;25331;16807;245;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;497
-4G;234;30;19;25331;16807;243;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;497
-4G;234;30;20;25331;16807;244;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;497
+4G;234;30;0;26391;16806;448;51.70237090809284;-2.172545822891897;Woeful Dane Farm, Woefuldane Bottom, Minchinhampton, Gloucestershire, England, UK;1617
+4G;234;30;1;26391;16806;447;51.70237090809284;-2.172545822891897;Woeful Dane Farm, Woefuldane Bottom, Minchinhampton, Gloucestershire, England, UK;1617
+4G;234;30;2;26391;16806;449;51.70237090809284;-2.172545822891897;Woeful Dane Farm, Woefuldane Bottom, Minchinhampton, Gloucestershire, England, UK;1617
+4G;234;30;0;26391;16807;245;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1617
+4G;234;30;1;26391;16807;243;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1617
+4G;234;30;2;26391;16807;244;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1617
+4G;234;30;3;26391;16807;245;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1815
+4G;234;30;4;26391;16807;243;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1815
+4G;234;30;5;26391;16807;244;51.753861089912206;-2.319042608141899;Stroudwater Navigation, Off Spring Hill, Churchend, Stonehouse, Gloucestershire, England, UK;1815
 4G;234;30;0;26391;16808;89;51.77812874689315;-2.3590990528464317;Canal Bank, Church Lane, Frampton on Severn, Gloucestershire, England, UK;1617
 4G;234;30;1;26391;16808;87;51.77812874689315;-2.3590990528464317;Canal Bank, Church Lane, Frampton on Severn, Gloucestershire, England, UK;1617
 4G;234;30;2;26391;16808;88;51.77812874689315;-2.3590990528464317;Canal Bank, Church Lane, Frampton on Severn, Gloucestershire, England, UK;1617
@@ -9897,8 +9920,8 @@
 4G;234;30;0;26411;16812;426;51.662900872860625;-2.0613758638501167;Cotswold Airport, A429, Rodmarton, Gloucestershire, England, UK;1617
 4G;234;30;1;26411;16812;428;51.662900872860625;-2.0613758638501167;Cotswold Airport, A429, Rodmarton, Gloucestershire, England, UK;1617
 4G;234;30;2;26411;16812;427;51.662900872860625;-2.0613758638501167;Cotswold Airport, A429, Rodmarton, Gloucestershire, England, UK;1617
-4G;234;30;0;25331;16813;338;51.72177871029594;-2.1297302842140198;Westley Farm, Stroud, Gloucestershire, England, UK;1617
-4G;234;30;2;25331;16813;337;51.72177871029594;-2.1297302842140198;Westley Farm, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;0;26411;16813;338;51.72177871029594;-2.1297302842140198;Westley Farm, Stroud, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;16813;337;51.72177871029594;-2.1297302842140198;Westley Farm, Stroud, Gloucestershire, England, UK;1617
 4G;234;30;0;26391;16814;359;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1617
 4G;234;30;1;26391;16814;199;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1617
 4G;234;30;3;26391;16814;359;51.73794835927939;-2.301114723086357;Stanley Downton Sewage Treatment Works, Stonehouse, Gloucestershire, England, UK;1815
@@ -10857,6 +10880,21 @@
 4G;234;15;10;57345;19256;126;52.54721155368231;-2.1148182079195976;60 Beacon Lane, Sedgley Beacon, Sedgley, Dudley, West Midlands, England, UK [Cornerstone];6300
 4G;234;30;13;25320;19273;97;51.511264008746615;-2.132738381624222;Springfield Farm, Stanton Lane, Stanton St Quintin, Wiltshire, England, UK;6225
 4G;234;30;0;25321;19275;407;51.41100978991096;-2.1829654276371;Pond Close Farm, Brockleaze, Corsham, Wiltshire, England, UK;1617
+4G;234;30;0;26391;19286;263;51.58587827812764;-2.0824738555050772;Milbourne Lane, Milbourne, Malmesbury, Wiltshire, England, UK;1617
+4G;234;30;1;26391;19286;262;51.58587827812764;-2.0824738555050772;Milbourne Lane, Milbourne, Malmesbury, Wiltshire, England, UK;1617
+4G;234;30;2;26391;19286;261;51.58587827812764;-2.0824738555050772;Milbourne Lane, Milbourne, Malmesbury, Wiltshire, England, UK;1617
+4G;234;30;12;26390;19286;242;51.58587827812764;-2.0824738555050772;Milbourne Lane, Milbourne, Malmesbury, Wiltshire, England, UK;6225
+4G;234;30;13;26390;19286;241;51.58587827812764;-2.0824738555050772;Milbourne Lane, Milbourne, Malmesbury, Wiltshire, England, UK;6225
+4G;234;30;14;26390;19286;240;51.58587827812764;-2.0824738555050772;Milbourne Lane, Milbourne, Malmesbury, Wiltshire, England, UK;6225
+4G;234;30;0;26391;19290;317;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;1617
+4G;234;30;1;26391;19290;315;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;1617
+4G;234;30;2;26391;19290;316;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;1617
+4G;234;30;3;26391;19290;317;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;1815
+4G;234;30;4;26391;19290;315;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;1815
+4G;234;30;5;26391;19290;316;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;1815
+4G;234;30;12;26390;19290;329;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;6225
+4G;234;30;13;26390;19290;327;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;6225
+4G;234;30;14;26390;19290;328;51.517282747700364;-2.241789953845648;Road off A4039, Littleton Drew, Wiltshire, England, UK;6225
 4G;234;15;10;24607;19290;369;51.47040143265824;-3.173237666487694;Anchor Works, Canal Industrial Estate, Dumballs Road, Butetown, Cardiff, Wales, UK;6300
 4G;234;15;12;24607;19290;450;51.47040143265824;-3.173237666487694;Anchor Works, Canal Industrial Estate, Dumballs Road, Butetown, Cardiff, Wales, UK;3501
 4G;234;15;14;24607;19290;45;51.47040143265824;-3.173237666487694;Anchor Works, Canal Industrial Estate, Dumballs Road, Butetown, Cardiff, Wales, UK;223
@@ -10869,7 +10907,7 @@
 4G;234;15;32;24607;19290;null;51.47040143265824;-3.173237666487694;Anchor Works, Canal Industrial Estate, Dumballs Road, Butetown, Cardiff, Wales, UK;3501
 4G;234;15;34;24607;19290;47;51.47040143265824;-3.173237666487694;Anchor Works, Canal Industrial Estate, Dumballs Road, Butetown, Cardiff, Wales, UK;223
 4G;234;15;38;24607;19290;209;51.47040143265824;-3.173237666487694;Anchor Works, Canal Industrial Estate, Dumballs Road, Butetown, Cardiff, Wales, UK;2850
-4G;234;30;0;25321;19293;306;51.40287109931996;-1.9578405842185018;Morgan's Hill, Bishops Cannings, Wiltshire, England, UK;1617
+4G;234;30;0;26391;19293;306;51.40287109931996;-1.9578405842185018;Morgan's Hill, Bishops Cannings, Wiltshire, England, UK;1617
 4G;234;30;0;26391;19306;95;51.54705;-2.17560;South of Townlease Farm, Hullavington, Wiltshire, England, UK;1617
 4G;234;30;1;26391;19306;94;51.54705;-2.17560;South of Townlease Farm, Hullavington, Wiltshire, England, UK;1617
 4G;234;30;2;26391;19306;93;51.54705;-2.17560;South of Townlease Farm, Hullavington, Wiltshire, England, UK;1617
@@ -11233,6 +11271,12 @@
 4G;234;30;4;25321;20325;78;51.51582034843039;-2.076061964035034;149 Seagry Road, Upper Seagry, Wiltshire, England, UK;1815
 4G;234;30;3;25321;20326;441;51.51847064859022;-1.9937054067850113;Waite Hill, B4069, Bradenstoke, Wiltshire, England, UK;1815
 4G;234;30;2;25321;20328;160;51.438168912818675;-2.27575846016407;Azimghur Barracks, Bath Road, Colerne, Wiltshire, England, UK;1617
+4G;234;30;0;26411;20335;373;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;20335;374;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;20335;372;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;12;26410;20335;456;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;13;26410;20335;458;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;14;26410;20335;457;51.67676392136658;-2.17354093737626;Tetbury Hill B4014, Avening, Cotswolds District, Gloucestershire, England, UK;6225
 4G;234;30;2;26621;20336;231;52.007351567335185;-2.0883917436003685;DE&S Ashchurch, 2 B4079, Ashchurch, Tewkesbury, Gloucestershire, England, UK;1617
 4G;234;30;5;26621;20336;231;52.007351567335185;-2.0883917436003685;DE&S Ashchurch, 2 B4079, Ashchurch, Tewkesbury, Gloucestershire, England, UK;1815
 4G;234;30;14;26620;20336;87;52.007351567335185;-2.0883917436003685;DE&S Ashchurch, 2 B4079, Ashchurch, Tewkesbury, Gloucestershire, England, UK;6225
@@ -11625,23 +11669,32 @@
 4G;234;30;12;26410;21039;422;51.809301317578736;-1.6796083375811577;A40, Great Barrington, Cotswolds District, Gloucestershire, England, UK;6225
 4G;234;30;13;26410;21039;420;51.809301317578736;-1.6796083375811577;A40, Great Barrington, Cotswolds District, Gloucestershire, England, UK;6225
 4G;234;30;14;26410;21039;421;51.809301317578736;-1.6796083375811577;A40, Great Barrington, Cotswolds District, Gloucestershire, England, UK;6225
-4G;234;30;0;25331;21042;300;51.70082926948487;-1.9634108617901804;49 Severells Drive, Cirencester, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;21042;301;51.70082926948487;-1.9634108617901804;49 Severells Drive, Cirencester, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;21043;388;51.699659585852665;-1.9151780381798744;Driffield Junction, A417, Cirencester, Gloucestershire, England, UK;1617
-4G;234;30;2;25331;21043;387;51.699659585852665;-1.9151780381798744;Driffield Junction, A417, Cirencester, Gloucestershire, England, UK;1617
+4G;234;30;0;26411;21042;300;51.70082926948487;-1.9634108617901804;49 Severells Drive, Cirencester, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;21042;301;51.70082926948487;-1.9634108617901804;49 Severells Drive, Cirencester, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;21042;302;51.70082926948487;-1.9634108617901804;49 Severells Drive, Cirencester, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;21043;388;51.699659585852665;-1.9151780381798744;Driffield Junction, A417, Cirencester, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;21043;387;51.699659585852665;-1.9151780381798744;Driffield Junction, A417, Cirencester, Gloucestershire, England, UK;1617
 4G;234;30;0;26411;21044;367;51.750741510520186;-1.994215026497841;Daglingworth Quarry Junction, Gloucester Road, Cirencester, Gloucestershire, England, UK;1617
 4G;234;30;1;26411;21044;368;51.750741510520186;-1.994215026497841;Daglingworth Quarry Junction, Gloucester Road, Cirencester, Gloucestershire, England, UK;1617
 4G;234;30;2;26411;21044;366;51.750741510520186;-1.994215026497841;Daglingworth Quarry Junction, Gloucester Road, Cirencester, Gloucestershire, England, UK;1617
 4G;234;30;12;26410;21044;132;51.750741510520186;-1.994215026497841;Daglingworth Quarry Junction, Gloucester Road, Cirencester, Gloucestershire, England, UK;6225
 4G;234;30;13;26410;21044;null;51.750741510520186;-1.994215026497841;Daglingworth Quarry Junction, Gloucester Road, Cirencester, Gloucestershire, England, UK;6400
 4G;234;30;14;26410;21044;438;51.750741510520186;-1.994215026497841;Daglingworth Quarry Junction, Gloucester Road, Cirencester, Gloucestershire, England, UK;6225
-4G;234;30;13;26410;21046;null;51.7075240822281;-2.020023912191391;Four Acre Plantation, Manor Farm Road, Coates, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;0;26411;21046;324;51.7075240822281;-2.020023912191391;Four Acre Plantation, Manor Farm Road, Coates, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;21046;326;51.7075240822281;-2.020023912191391;Four Acre Plantation, Manor Farm Road, Coates, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;21046;325;51.7075240822281;-2.020023912191391;Four Acre Plantation, Manor Farm Road, Coates, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;12;26410;21046;324;51.7075240822281;-2.020023912191391;Four Acre Plantation, Manor Farm Road, Coates, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;13;26410;21046;326;51.7075240822281;-2.020023912191391;Four Acre Plantation, Manor Farm Road, Coates, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;14;26410;21046;325;51.7075240822281;-2.020023912191391;Four Acre Plantation, Manor Farm Road, Coates, Cotswolds District, Gloucestershire, England, UK;6225
 4G;234;30;0;26411;21048;174;51.852036007902676;-1.811704784631729;Farmington Quarry, Fosse Way A429, Farmington, Cotswolds District, Gloucestershire, England, UK;1617
 4G;234;30;1;26411;21048;175;51.852036007902676;-1.811704784631729;Farmington Quarry, Fosse Way A429, Farmington, Cotswolds District, Gloucestershire, England, UK;1617
 4G;234;30;2;26411;21048;176;51.852036007902676;-1.811704784631729;Farmington Quarry, Fosse Way A429, Farmington, Cotswolds District, Gloucestershire, England, UK;1617
 4G;234;30;12;26410;21048;174;51.852036007902676;-1.811704784631729;Farmington Quarry, Fosse Way A429, Farmington, Cotswolds District, Gloucestershire, England, UK;6225
 4G;234;30;13;26410;21048;175;51.852036007902676;-1.811704784631729;Farmington Quarry, Fosse Way A429, Farmington, Cotswolds District, Gloucestershire, England, UK;6225
 4G;234;30;14;26410;21048;176;51.852036007902676;-1.811704784631729;Farmington Quarry, Fosse Way A429, Farmington, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;0;26411;21052;371;51.66688313068922;-2.0992380107848594;A433, Culkerton, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;21052;369;51.66688313068922;-2.0992380107848594;A433, Culkerton, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;21052;370;51.66688313068922;-2.0992380107848594;A433, Culkerton, Cotswolds District, Gloucestershire, England, UK;1617
 4G;234;15;10;41086;21062;297;53.77485983640877;-0.2938443794846535;Bluebell Fields, Bayswater Court, Sutton, Hull, East Riding of Yorkshire, England, UK;6300
 4G;234;15;12;41086;21062;183;53.77485983640877;-0.2938443794846535;Bluebell Fields, Bayswater Court, Sutton, Hull, East Riding of Yorkshire, England, UK;3501
 4G;234;15;14;41086;21062;201;53.77485983640877;-0.2938443794846535;Bluebell Fields, Bayswater Court, Sutton, Hull, East Riding of Yorkshire, England, UK;223
@@ -11797,6 +11850,15 @@
 4G;234;30;0;26391;21252;344;51.60832504288341;-2.4837325885891914;Green Lane, Milbury Heath, South Gloucestershire, West of England, England, UK;1617
 4G;234;30;1;26391;21252;343;51.60832504288341;-2.4837325885891914;Green Lane, Milbury Heath, South Gloucestershire, West of England, England, UK;1617
 4G;234;30;2;26391;21252;342;51.60832504288341;-2.4837325885891914;Green Lane, Milbury Heath, South Gloucestershire, West of England, England, UK;1617
+4G;234;30;0;26391;21254;123;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;1617
+4G;234;30;1;26391;21254;125;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;1617
+4G;234;30;2;26391;21254;124;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;1617
+4G;234;30;3;26391;21254;123;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;1815
+4G;234;30;4;26391;21254;125;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;1815
+4G;234;30;5;26391;21254;124;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;1815
+4G;234;30;12;26390;21254;371;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;6225
+4G;234;30;13;26390;21254;369;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;6225
+4G;234;30;14;26390;21254;370;51.497995;-2.3589376;Off Bath Road, Tormarton, South Gloucestershire, West of England, England, UK;6225
 4G;234;30;0;26391;21255;110;51.59191638650792;-2.08946630358696;Whychurch Water Tower, 57 Crudwell Road A429, Malmesbury, Wiltshire, England, UK;1617
 4G;234;30;1;26391;21255;109;51.59191638650792;-2.08946630358696;Whychurch Water Tower, 57 Crudwell Road A429, Malmesbury, Wiltshire, England, UK;1617
 4G;234;30;2;26391;21255;108;51.59191638650792;-2.08946630358696;Whychurch Water Tower, 57 Crudwell Road A429, Malmesbury, Wiltshire, England, UK;1617
@@ -11894,6 +11956,15 @@
 4G;234;30;0;25331;21278;384;51.65804228506359;-2.4316608533263206;Welcome Break M5 Michaelwood Services Northbound, Woodford, Gloucestershire, England, UK;1617
 4G;234;30;1;25331;21278;386;51.65804228506359;-2.4316608533263206;Welcome Break M5 Michaelwood Services Northbound, Woodford, Gloucestershire, England, UK;1617
 4G;234;30;2;25331;21278;385;51.65804228506359;-2.4316608533263206;Welcome Break M5 Michaelwood Services Northbound, Woodford, Gloucestershire, England, UK;1617
+4G;234;30;0;26391;21279;105;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;1;26391;21279;107;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;2;26391;21279;106;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;1617
+4G;234;30;3;26391;21279;105;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;1815
+4G;234;30;4;26391;21279;462;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;1815
+4G;234;30;5;26391;21279;null;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;1815
+4G;234;30;12;26390;21279;null;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;13;26390;21279;null;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;6225
+4G;234;30;14;26390;21279;410;51.64575500546526;-2.1624363653637206;Tetbury Water Tower, Lowfield Road, Tetbury, Cotswolds District, Gloucestershire, England, UK;6225
 4G;234;15;14;24607;21281;115;;;-;223
 4G;234;15;16;24607;21281;456;;;-;1363
 4G;234;15;18;24607;21281;430;;;-;2850
@@ -12070,6 +12141,10 @@
 4G;234;30;12;26620;21648;221;52.135726476547376;-2.199513651430607;M5 North, Kempsey, Worcester, Worcestershire, England, UK;6225
 4G;234;30;13;26620;21648;219;52.135726476547376;-2.199513651430607;M5 North, Kempsey, Worcester, Worcestershire, England, UK;6225
 4G;234;30;14;26620;21648;220;52.135726476547376;-2.199513651430607;M5 North, Kempsey, Worcester, Worcestershire, England, UK;6225
+4G;234;30;0;26391;21673;216;51.62991533377565;-2.255515629138787;Bowldown Farm Airstrip, A46, Leighterton, Cotswold District, Gloucestershire, England, UK;1617
+4G;234;30;2;26391;21673;218;51.62991533377565;-2.255515629138787;Bowldown Farm Airstrip, A46, Leighterton, Cotswold District, Gloucestershire, England, UK;1617
+4G;234;30;12;26390;21673;357;51.62991533377565;-2.255515629138787;Bowldown Farm Airstrip, A46, Leighterton, Cotswold District, Gloucestershire, England, UK;6225
+4G;234;30;14;26390;21673;359;51.62991533377565;-2.255515629138787;Bowldown Farm Airstrip, A46, Leighterton, Cotswold District, Gloucestershire, England, UK;6225
 4G;234;30;0;26621;21676;256;52.19440979431774;-2.209821380674839;Elgar House, 1d Shrub Hill, Worcester, Worcestershire, England, UK;1617
 4G;234;30;1;26621;21676;257;52.19440979431774;-2.209821380674839;Elgar House, 1d Shrub Hill, Worcester, Worcestershire, England, UK;1617
 4G;234;30;2;26621;21676;255;52.19440979431774;-2.209821380674839;Elgar House, 1d Shrub Hill, Worcester, Worcestershire, England, UK;1617
@@ -12582,12 +12657,12 @@
 4G;234;15;38;57379;22829;78;53.4591047964892;-2.96092171221972;15 Glenbank Cl, Liverpool, Merseyside, England, UK;2850
 4G;234;30;2;26022;22846;462;52.32080548535443;-4.063210040330887;B4576, Penciog, Ceredigion, Wales, UK;1617
 4G;234;30;14;26020;22846;462;52.32080548535443;-4.063210040330887;B4576, Penciog, Ceredigion, Wales, UK;6225
-4G;234;30;0;25331;22859;321;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;1617
-4G;234;30;1;25331;22859;366;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;1617
-4G;234;30;2;25331;22859;322;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;1617
-4G;234;30;12;25330;22859;428;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;6225
-4G;234;30;13;25330;22859;427;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;6225
-4G;234;30;14;25330;22859;426;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;6225
+4G;234;30;0;26411;22859;321;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;1617
+4G;234;30;1;26411;22859;366;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;1617
+4G;234;30;2;26411;22859;322;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;1617
+4G;234;30;12;26410;22859;428;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;6225
+4G;234;30;13;26410;22859;427;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;6225
+4G;234;30;14;26410;22859;426;51.77490960712049;-2.0958754420280457;Lypiatt Farm, Miserdon, Gloucestershire, England, UK;6225
 4G;234;15;30;6190;22870;193;51.4808043088957;-0.4851536080241204;Margaret Cassidy House, Bath Rd, Longford, West Drayton, Hillingdon, Greater London, England, UK;6300
 4G;234;15;32;6190;22870;314;51.4808043088957;-0.4851536080241204;Margaret Cassidy House, Bath Rd, Longford, West Drayton, Hillingdon, Greater London, England, UK;3501
 4G;234;15;220;6190;22870;174;51.4808043088957;-0.4851536080241204;Margaret Cassidy House, Bath Rd, Longford, West Drayton, Hillingdon, Greater London, England, UK;9360
@@ -12836,6 +12911,7 @@
 4G;234;15;22;24610;23698;223;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;3501
 4G;234;15;30;24610;23698;245;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;6300
 4G;234;15;32;24610;23698;224;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;3501
+4G;234;15;230;24610;23698;443;51.70362358756439;-2.2921115532517433;Tinkley Lane, The Cross, Nympsfield, Stonehouse, Gloucestershire, England, UK;9360
 4G;234;15;null;24610;23776;429;51.74206595464024;-2.2826436907052994;Wycliffe College, Bristol Road A419, Stonehouse, Gloucestershire, England, UK;10020
 4G;234;15;14;24610;23776;465;51.74206595464024;-2.2826436907052994;Wycliffe College, Bristol Road A419, Stonehouse, Gloucestershire, England, UK;223
 4G;234;15;16;24610;23776;477;51.74206595464024;-2.2826436907052994;Wycliffe College, Bristol Road A419, Stonehouse, Gloucestershire, England, UK;1363
@@ -12892,8 +12968,10 @@
 4G;234;15;38;57379;23988;491;53.4064913474957;-2.89252907037735;Broadgreen Station (Stop P), Liverpool, Merseyside, England, UK;2850
 4G;234;15;10;24723;24009;261;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;6300
 4G;234;15;12;24723;24009;33;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;3501
+4G;234;15;13;24723;24009;453;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;10220
 4G;234;15;20;24723;24009;262;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;6300
 4G;234;15;22;24723;24009;34;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;3501
+4G;234;15;23;24723;24009;454;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;10220
 4G;234;15;30;24723;24009;263;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;6300
 4G;234;15;32;24723;24009;35;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;3501
 4G;234;15;33;24723;24009;455;51.800986163717035;-2.2899865731596947;Hiltmead Lane, Off Bath Road A430, Hardwicke, Gloucester, Gloucestershire, England, UK;10220
@@ -16231,7 +16309,15 @@
 4G;234;10;120;17153;101849;418;51.51822;-2.2548118;M4 East, Littleton Drew, Wiltshire, England, UK;6400
 4G;234;10;130;17153;101849;419;51.51822;-2.2548118;M4 East, Littleton Drew, Wiltshire, England, UK;6400
 4G;234;10;110;16626;101851;294;51.71973388625793;-2.090344727039337;Emmerson Lane, Cirencester, Gloucestershire, England, UK;6400
+4G;234;10;120;16626;101851;295;51.71973388625793;-2.090344727039337;Emmerson Lane, Cirencester, Gloucestershire, England, UK;6400
+4G;234;10;110;16576;101854;183;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;6400
+4G;234;10;114;16576;101854;183;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;347
+4G;234;10;120;16576;101854;184;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;6400
+4G;234;10;124;16576;101854;184;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;347
+4G;234;10;130;16576;101854;185;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;6400
+4G;234;10;134;16576;101854;185;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;347
 4G;234;10;140;16576;101854;186;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;6400
+4G;234;10;144;16576;101854;186;51.414836345578664;-1.5159010514616966;Hungerford Town Hall, High Street A338, Hungerford, West Berkshire, England, UK;347
 4G;234;10;110;16576;101859;81;51.46413697006757;-1.2748462334275246;2 Oareborough Ln, Hermitage, Thatcham, West Berkshire, England, UK;6400
 4G;234;10;114;16576;101859;138;51.46413697006757;-1.2748462334275246;2 Oareborough Ln, Hermitage, Thatcham, West Berkshire, England, UK;347
 4G;234;10;120;16576;101859;82;51.46413697006757;-1.2748462334275246;2 Oareborough Ln, Hermitage, Thatcham, West Berkshire, England, UK;6400
@@ -19321,15 +19407,6 @@
 4G;234;10;215;17072;126888;138;51.81323995389681;-2.2696738690137863;FLI Structures, Waterwells Business Park, Waterwells Drive, Quedgeley, Gloucester, Gloucestershire, England, UK;37900
 4G;234;10;225;17072;126888;139;51.81323995389681;-2.2696738690137863;FLI Structures, Waterwells Business Park, Waterwells Drive, Quedgeley, Gloucester, Gloucestershire, England, UK;37900
 4G;234;10;235;17072;126888;140;51.81323995389681;-2.2696738690137863;FLI Structures, Waterwells Business Park, Waterwells Drive, Quedgeley, Gloucester, Gloucestershire, England, UK;37900
-3G;234;10;25096;11811;982;2;51.38021608979318;-2.3597390444613597;O2 Boostbox, Tesco Express, 6 Stall Street, Bath, Bath and North East Somerset, West of England, England, UK;10711
-3G;234;10;51534;19211;982;1;51.8273713;-2.2793084;O2 Boostbox, Tesco Extra, Severnvale Drive, Quedgeley, Gloucester, Gloucestershire, England, UK;10711
-3G;234;10;54993;19811;982;1;51.3464727;-2.9748913;O2 Boostbox, Tesco, Station Road A370, Weston-super-mare, North Somerset, England, UK;10711
-3G;234;10;62615;19211;982;3;51.8273713;-2.2793084;O2 Boostbox, Tesco Extra, Severnvale Drive, Quedgeley, Gloucester, Gloucestershire, England, UK;10711
-3G;234;10;62630;18511;982;3;51.56205046738565;-1.7837350443005562;O2 Boostbox, Tesco Express, 13-17 The Parade, Swindon, Wiltshire, England, UK [SN1 1BB];10711
-3G;234;10;62831;19111;982;2;51.746845;-2.2239596;O2 Boostbox, Tesco, Stratford Road, Stroud, Gloucestershire, England, UK;10711
-3G;234;10;62832;19111;982;3;51.746845;-2.2239596;O2 Boostbox, Tesco, Stratford Road, Stroud, Gloucestershire, England, UK;10711
-3G;234;10;62907;18511;982;1;51.846714;-2.19973;O2 Boostbox, Tesco Express, Mead Road, Abbeydale, Gloucester, Gloucestershire, England, UK;10711
-3G;234;10;50393;11811;984;2;52.97113323259373;-0.061271083713164275;O2 Boostbox, Tesco, Westbridge Road, Staniland, Boston, Lincolnshire, England, UK;10711
 4G;234;15;10;6190;500003;28;51.50376801900035;-0.5004257708787918;11 Thorney Mill Rd, Iver, Buckinghamshire, England, UK;6300
 4G;234;15;12;6190;500003;28;51.50376801900035;-0.5004257708787918;11 Thorney Mill Rd, Iver, Buckinghamshire, England, UK;3501
 4G;234;15;15;6190;500003;28;51.50376801900035;-0.5004257708787918;11 Thorney Mill Rd, Iver, Buckinghamshire, England, UK;247
@@ -24018,6 +24095,9 @@
 4G;234;10;136;35088;549441;227;55.9502109261098;-3.20866227149963;2/4 Shandwick Pl, Edinburgh, Scotland, UK;39250
 4G;234;10;137;35088;549441;227;55.9502109261098;-3.20866227149963;2/4 Shandwick Pl, Edinburgh, Scotland, UK;39448
 4G;234;10;114;16625;549638;45;51.45619513656849;-2.59749848395586;Chapel of the Three Kings of Cologne, 16 Christmas Steps, City Centre, Bristol, West of England, England, UK [Site ID 102455];1228
+4G;234;10;114;16544;549676;47;51.565057262584325;-1.7846293515138596;The Queen's Tap, Wellington Street, Swindon, Wiltshire, England, UK [Site ID 103934];1228
+4G;234;10;114;16544;549677;null;51.56645434084205;-1.7750271727971274;57 County Road B4289, Swindon, Wiltshire, England, UK [Site ID 103935];1228
+4G;234;10;114;16544;549678;null;51.565628;-1.778182;39 Manchester Road, Swindon, Wiltshire, England, UK [Site ID 103936];1228
 4G;234;10;132;33840;550190;436;52.41388867265134;-1.9218607619404793;Lakeside Business Centre, Lifford Lane, Kings Norton, Birmingham, West Midlands, England, UK;3725
 4G;234;10;136;33840;550191;436;52.41388867265134;-1.9218607619404793;Lakeside Business Centre, Lifford Lane, Kings Norton, Birmingham, West Midlands, England, UK;39250
 4G;234;10;135;33840;550261;356;52.42387545405639;-1.9243914261460306;Charlotte House, 1B Charlotte Rd, Stirchley, Birmingham, West Midlands, England, UK;347
